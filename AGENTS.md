@@ -7,8 +7,8 @@
 - GitHub Repo：（待設定）
 
 ## Obsidian 關聯筆記
-- Vault 路徑：（待設定）
-- 專案駕駛艙：（待設定）
+- Vault 路徑：`/Users/tunyuan/opencode_0715`
+- 專案駕駛艙：`/Users/tunyuan/opencode_0715/04-專案/單科期末評語產生器-專案駕駛艙.md`
 
 ## 工作與安全規則
 - 回應使用繁體中文（台灣）。
