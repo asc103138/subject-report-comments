@@ -1,0 +1,41 @@
+{
+  "taskSpaceId": 21,
+  "className": "四年丙班",
+  "gradeFolder": "g:/我的雲端硬碟/期末評語/四年級",
+  "commentsFile": "grade4-9level-comments.md",
+  "dailyLifeFile": "grade4-daily-life-comments.md",
+  "modules": [
+    "comments",
+    "regular_scores",
+    "daily_life",
+    "counseling_copy",
+    "interviews"
+  ],
+  "subjects": "ALL",
+  "autoSaveComments": true,
+  "regularScore": {
+    "stageForMulti": "2",
+    "scoreMin": 92,
+    "scoreMax": 96,
+    "exportToSection": false
+  },
+  "interview": {
+    "interviewer": "謝敦元",
+    "method": "個別訪談",
+    "connecter": "學生本人",
+    "semesterId": "51",
+    "targetCount": 2,
+    "schoolDays": [
+      "2026-10-12", "2026-10-15", "2026-10-16", "2026-10-21", "2026-10-23",
+      "2026-11-09", "2026-11-12", "2026-11-18", "2026-11-27", "2026-12-02",
+      "2026-12-11", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-24"
+    ]
+  },
+  "seatLevels": {
+    "1": "低1", "2": "高3", "3": "低1", "4": "高2", "5": "中2", "6": "中1", "7": "中1",
+    "8": "中2", "9": "中3", "10": "中3", "11": "高2", "12": "低2", "13": "中1", "14": "中1",
+    "15": "高1", "16": "高3", "17": "中2", "18": "高1", "19": "高2", "20": "高2", "21": "高3",
+    "22": "低2", "23": "中1", "24": "高3", "25": "中2", "26": "低1", "27": "高2", "28": "低1"
+  },
+  "dryRun": false
+}

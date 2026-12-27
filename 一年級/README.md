@@ -19,4 +19,6 @@
   - 單元：`風兒變變變`、`校園尋寶趣`（吹泡泡／泡泡畫）、`尋找校園風`（風的童玩／十字球）、`戶外教育 & 運動會`。
 
 ## 檔案清單
-- [grade1-3level-comments.md](grade1-3level-comments.md)：一年級 6 科三層次完整評語庫（編號 `1～90`）
+- [grade1-3level-comments.md](grade1-3level-comments.md)：一年級 6 科三層次評語庫（編號 `1～90`）
+- [grade1-9level-comments.md](grade1-9level-comments.md)：一年級 6 科九層次評語庫（對齊 108 課綱第一學習階段與表 4 彈性學習課程計畫，編號 `1～162`）
+- [grade1-daily-life-comments.md](grade1-daily-life-comments.md)：一年級日常生活表現評語庫（9 層次 × 3 句，共 `27` 句）
